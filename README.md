@@ -23,7 +23,7 @@ Building **VoltMate** (EV charging Android app) and **SCI-LAB** (interactive sci
 |---------|-------------|------------|
 | [**VoltMate**](https://github.com/Deeraj1606/voltmate) | EV charger-sharing Android app with wallet, booking & real-time map | Kotlin, Compose, Firebase |
 | [**SCI-LAB**](https://github.com/Deeraj1606/science-simulator) | Browser-based physics/chemistry/math simulation workstation | React, TypeScript, Vite |
-| [**CineCore**](https://github.com/Deeraj1606/CineCore) | Filmmaking & production management operating system | Vanilla JS, Firebase, IndexedDB |
+| [**CineCore**](https://github.com/Deeraj1606/CineCore) | Open-source screenwriting, Story Flow, Dynamic Links & production studio ([Live](https://cinecoreapp.netlify.app)) | React 19, TypeScript, Firebase, Supabase, Google Drive |
 | [**BBC Studios**](https://github.com/Deeraj1606/bbc-studios) | Premium streaming platform with admin CMS & watchlist | Next.js 16, Tailwind, Firebase |
 | [**Smart Fan**](https://github.com/Deeraj1606/Automated-Smart-Fan) | IoT temperature-adaptive fan with OLED display & cloud sync | C++, ESP32, Arduino IoT Cloud |
 
