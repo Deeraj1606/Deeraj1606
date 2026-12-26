@@ -2,10 +2,11 @@
 
 Android Developer • Full-Stack Web Engineer • IoT/Embedded Tinkerer
 
-Building **VoltMate** (EV charging Android app) and **SCI-LAB** (interactive science workstation).
+Building **FluxPad** (open-source Windows 10/11 trackpad gesture utility), **VoltMate** (EV charging Android app), and **SCI-LAB** (interactive science workstation).
 
 ### Tech Stack
 
+![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
@@ -21,6 +22,7 @@ Building **VoltMate** (EV charging Android app) and **SCI-LAB** (interactive sci
 
 | Project | What it does | Built with |
 |---------|-------------|------------|
+| [**FluxPad**](https://github.com/Deeraj1606/FluxPad) | Free & open-source (MIT) Alt-activated trackpad gesture control for Windows 10 & 11 with Apple Liquid Glass overlay ([Download v1.0.0](https://github.com/Deeraj1606/FluxPad/releases/download/v1.0.0/FluxPad-Setup-1.0.0.exe)) | Rust, Win32, egui, HID Raw Input |
 | [**VoltMate**](https://github.com/Deeraj1606/voltmate) | EV charger-sharing Android app with wallet, booking & real-time map | Kotlin, Compose, Firebase |
 | [**SCI-LAB**](https://github.com/Deeraj1606/science-simulator) | Browser-based physics/chemistry/math simulation workstation | React, TypeScript, Vite |
 | [**CineCore**](https://github.com/Deeraj1606/CineCore) | Open-source screenwriting, Story Flow, Dynamic Links & production studio ([Live](https://cinecoreapp.netlify.app)) | React 19, TypeScript, Firebase, Supabase, Google Drive |
